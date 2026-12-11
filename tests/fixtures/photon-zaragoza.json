@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "N",
+        "osm_id": 266776249,
+        "osm_key": "place",
+        "osm_value": "city",
+        "type": "district",
+        "name": "Zaragoza",
+        "city": "Zaragoza",
+        "county": "Zaragoza",
+        "state": "Aragón",
+        "country": "España",
+        "postcode": "50001",
+        "countrycode": "ES"
+      },
+      "geometry": { "type": "Point", "coordinates": [-0.8809428, 41.6521342] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 345740,
+        "osm_key": "boundary",
+        "osm_value": "administrative",
+        "type": "city",
+        "name": "Zaragoza",
+        "county": "Zaragoza",
+        "state": "Aragón",
+        "country": "España",
+        "countrycode": "ES",
+        "extra": { "admin_level": "8" },
+        "extent": [-1.1737289, 41.9314873, -0.6803895, 41.4516625]
+      },
+      "geometry": { "type": "Point", "coordinates": [-0.9101268, 41.6915847] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 349030,
+        "osm_key": "place",
+        "osm_value": "province",
+        "type": "county",
+        "name": "Zaragoza",
+        "state": "Aragón",
+        "country": "España",
+        "countrycode": "ES",
+        "extra": { "admin_level": "6" },
+        "extent": [-2.1736713, 42.744126, 0.3856642, 40.9362157]
+      },
+      "geometry": { "type": "Point", "coordinates": [-1.169509, 41.840047] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 1324938,
+        "osm_key": "place",
+        "osm_value": "town",
+        "type": "city",
+        "name": "Zaragoza",
+        "county": "Bajo Cauca",
+        "state": "Antioquia",
+        "country": "Colombia",
+        "countrycode": "CO",
+        "extra": { "admin_level": "6" },
+        "extent": [-75.0714898, 7.7254837, -74.6157949, 7.263796]
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.8682314, 7.4925154] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 5606668,
+        "osm_key": "boundary",
+        "osm_value": "administrative",
+        "type": "county",
+        "name": "Zaragoza",
+        "state": "Coahuila",
+        "country": "México",
+        "countrycode": "MX",
+        "extra": { "admin_level": "6" },
+        "extent": [-101.9972022, 29.3718418, -100.6036666, 28.3764617]
+      },
+      "geometry": { "type": "Point", "coordinates": [-101.5245368, 28.8695421] }
+    }
+  ]
+}
